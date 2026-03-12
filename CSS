@@ -1,0 +1,41 @@
+*{ /* SERVE PARA FECHAR */
+    margin: 0;
+    padding: 0;
+}
+header{
+    width: 50%; /* largura*/
+    margin: 0 auto;
+    /* alinhamento do header no centro*/
+    border: 3px solid black ;
+    /* Alinhamento imagem */
+    display: flex;
+    justify-content: space-between;
+    background-color: wheat;
+    
+}
+header figure{
+    width: 80px;
+    border: solid 2px black;    
+
+}
+header ul{
+    list-style: none;
+    text-indent: 15px;
+}
+header img{
+    width: 100%;
+}
+body{
+    background-color: antiquewhite;
+}
+.Segun{
+    width: 50%; /* largura*/
+    margin: 0 auto;
+    /* alinhamento do header no centro*/
+    border: 3px solid black ;
+    /* Alinhamento imagem */
+    display: block;
+    justify-content: space-between;
+    background-color: wheat;
+    
+}
